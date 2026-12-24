@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use or discuss this FPGA TDC core, please cite the repository and identify the commit you used."
+type: software
+title: "fpga-tdc — Uncalibrated FPGA time-to-digital converter"
+authors:
+  - name: "yinQEn"
+repository-code: "https://github.com/yinQEn/fpga-tdc"
+url: "https://github.com/yinQEn/fpga-tdc"
+keywords:
+  - FPGA
+  - time-to-digital converter
+  - SystemVerilog
+  - CARRY4

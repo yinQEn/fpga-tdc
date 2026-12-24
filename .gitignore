@@ -1,0 +1,25 @@
+# Publish only the intentionally listed sources. Local builds stay out of Git.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CITATION.cff
+!/rtl/
+!/rtl/tdc.sv
+!/rtl/delay_line.sv
+!/rtl/decoder.sv
+!/rtl/interval_meter.sv
+!/sim/
+!/sim/tb_tdc.sv
+!/constraints/
+!/constraints/tdc_ooc.xdc
+!/scripts/
+!/scripts/build.ps1
+!/scripts/sim.ps1
+!/scripts/build.tcl
+!/scripts/reports.tcl
+!/scripts/capture.tcl
+!/scripts/check_wave.py
+!/docs/
+!/docs/first-pair.svg
+!/docs/verification.md

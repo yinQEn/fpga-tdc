@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1160 504">
+<title>First valid START/STOP pair in the XSim trace. Uncalibrated behavioral simulation.</title>
+<rect width="1160" height="504" rx="14" fill="#112139"/>
+<g font-family="Consolas,monospace">
+<text x="30" y="44" fill="#f5f8ff" font-size="25" text-anchor="start">FPGA TDC</text>
+<text x="200" y="44" fill="#bfd1e3" font-size="21" text-anchor="start">START / STOP</text>
+<text x="1126" y="43" fill="#ffcc83" font-size="18" text-anchor="end">XSim   /   200 MHz   /   uncalibrated</text>
+<text x="30" y="90" fill="#bfd1e3" font-size="16" text-anchor="start">Time (ns)</text>
+<text x="208" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">0</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M208 101V395"/>
+<text x="318" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">10</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M318 101V395"/>
+<text x="428" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">20</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M428 101V395"/>
+<text x="538" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">30</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M538 101V395"/>
+<text x="648" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">40</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M648 101V395"/>
+<text x="758" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">50</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M758 101V395"/>
+<text x="868" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">60</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M868 101V395"/>
+<text x="978" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">70</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M978 101V395"/>
+<text x="1088" y="90" fill="#bfd1e3" font-size="16" text-anchor="middle">80</text>
+<path stroke="#375170" stroke-dasharray="3 5" d="M1088 101V395"/>
+<text x="30" y="144" fill="#75e5c5" font-size="17" text-anchor="start">start_signal</text>
+<path d="M164 149H208V128H406V149H1121" stroke="#75e5c5" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<text x="210.0" y="121" fill="#75e5c5" font-size="14" text-anchor="start">0 ns</text>
+<text x="30" y="199" fill="#75e5c5" font-size="17" text-anchor="start">stop_signal</text>
+<path d="M164 204H380.7V183H446.7V204H1121" stroke="#75e5c5" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<text x="382.7" y="176" fill="#75e5c5" font-size="14" text-anchor="start">15.7 ns</text>
+<text x="30" y="254" fill="#89c7ff" font-size="17" text-anchor="start">a_valid</text>
+<path d="M164 259H670V238H725V259H1121" stroke="#89c7ff" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<text x="672.0" y="231" fill="#89c7ff" font-size="14" text-anchor="start">42 ns</text>
+<text x="30" y="309" fill="#89c7ff" font-size="17" text-anchor="start">b_valid</text>
+<path d="M164 314H835V293H890V314H1121" stroke="#89c7ff" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<text x="837.0" y="286" fill="#89c7ff" font-size="14" text-anchor="start">57 ns</text>
+<text x="30" y="364" fill="#ffcc83" font-size="17" text-anchor="start">result_valid</text>
+<path d="M164 369H1000V348H1055V369H1121" stroke="#ffcc83" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<text x="1002.0" y="341" fill="#ffcc83" font-size="14" text-anchor="start">72 ns</text>
+<path d="M30 407H1130" stroke="#42566e"/>
+<text x="30" y="452" fill="#75e5c5" font-size="19" text-anchor="start">Input   15.7 ns</text>
+<text x="337" y="452" fill="#89c7ff" font-size="19" text-anchor="start">Coarse   3 cycles</text>
+<text x="662" y="452" fill="#bfd1e3" font-size="18" text-anchor="start">Raw   384 / 384</text>
+<text x="1127" y="452" fill="#ffcc83" font-size="19" text-anchor="end">Model   15 ns</text>
+</g>
+</svg>
